@@ -1,12 +1,12 @@
 /* oxlint-disable next/no-img-element -- Use the photograph supplied with the event project. */
-import { basePath } from '@/lib/site';
+import { arcaTalksUrl, basePath } from '@/lib/site';
 
 export const arcaTalksPath = '/proyectos/arca-talks/';
 type Locale = 'es' | 'en';
 
 const copy = {
   es: {
-    agenda: 'En nuestra agenda', upcoming: 'Próximo evento', date: '21–22 enero 2027',
+    agenda: 'En nuestra agenda', upcoming: 'Próximo evento', date: '26–27 enero 2027',
     tagline: 'Competencias que abren puertas.',
     intro: 'Ideas, conversaciones y nuevas perspectivas sobre nuestro futuro profesional.',
     discover: 'Descubre las jornadas', eyebrow: 'Jornadas · IES Arca Real · Valladolid',
@@ -20,7 +20,7 @@ const copy = {
     encounterBody: 'El alumnado de Gestión Administrativa y Asistencia a la Dirección toma la palabra en unas jornadas dedicadas a la comunicación y las competencias profesionales.',
     topics: ['Comunicación profesional', 'Trabajo en equipo', 'Resolución de conflictos', 'Igualdad de oportunidades', 'IA y pensamiento crítico', 'Sostenibilidad empresarial'],
     daysLabel: 'Dos días para conectar', programmeTitle: 'El programa.', preparing: 'En preparación',
-    days: ['Jueves · enero', 'Viernes · enero'], pending: 'Programa y horarios pendientes de confirmar.',
+    days: ['Martes · enero', 'Miércoles · enero'], pending: 'Programa y horarios pendientes de confirmar.',
     programmeNote: 'Aquí encontrarás el orden de las charlas, sus ponentes y la información para asistir.',
     collectionLabel: 'El evento continúa aquí', collectionTitle: 'Las ideas se quedan.', after: 'Después de las jornadas',
     collectionBody: 'Un recopilatorio para volver a las charlas, recuperar sus ideas principales y consultar los materiales compartidos por sus protagonistas.',
@@ -32,7 +32,7 @@ const copy = {
     groups: ['1.º Gestión Administrativa', '1.º Asistencia a la Dirección'], team: '2.º Asistencia a la Dirección',
   },
   en: {
-    agenda: 'On our calendar', upcoming: 'Upcoming event', date: '21–22 January 2027',
+    agenda: 'On our calendar', upcoming: 'Upcoming event', date: '26–27 January 2027',
     tagline: 'Skills that open doors.',
     intro: 'Ideas, conversations and new perspectives on our professional future.',
     discover: 'Discover the event', eyebrow: 'Talks · IES Arca Real · Valladolid',
@@ -46,7 +46,7 @@ const copy = {
     encounterBody: 'Students from the Administrative Management and Executive Assistance programmes take the floor at an event dedicated to communication and professional skills.',
     topics: ['Professional communication', 'Teamwork', 'Conflict resolution', 'Equal opportunities', 'AI and critical thinking', 'Business sustainability'],
     daysLabel: 'Two days to connect', programmeTitle: 'The programme.', preparing: 'In preparation',
-    days: ['Thursday · January', 'Friday · January'], pending: 'Programme and times to be confirmed.',
+    days: ['Tuesday · January', 'Wednesday · January'], pending: 'Programme and times to be confirmed.',
     programmeNote: 'The running order, speakers and attendance information will be shared here.',
     collectionLabel: 'The event lives on here', collectionTitle: 'The ideas stay.', after: 'After the event',
     collectionBody: 'A collection to revisit the talks, explore their key ideas and consult the resources shared by their speakers.',
@@ -61,16 +61,15 @@ const copy = {
 
 export function ArcaTalksTeaser({ locale = 'es' }: { locale?: Locale }) {
   const t = copy[locale];
-  const href = `${basePath}${locale === 'en' ? '/en' : ''}${arcaTalksPath}`;
   return (
     <section className="arca-talks-teaser shell" aria-labelledby="arca-talks-feature-title">
       <div className="arca-talks-feature-heading">
         <p className="eyebrow">{t.agenda}</p><span className="arca-talks-status">{t.upcoming}</span>
       </div>
-      <a className="arca-talks-banner" href={href}>
+      <a className="arca-talks-banner" href={arcaTalksUrl}>
         <span className="arca-talks-wordmark" aria-hidden="true">ARCA<span>TALKS<span className="arca-talks-dot">.</span></span></span>
         <div className="arca-talks-banner-copy">
-          <p className="arca-talks-date">{t.date} · IES Arca Real</p>
+          <p className="arca-talks-date">{t.date} · Centro Cívico Delicias</p>
           <h2 id="arca-talks-feature-title"><span className="sr-only">ARCA TALKS. </span>{t.tagline}</h2>
           <p>{t.intro}</p>
           <span className="arca-talks-banner-link">{t.discover}</span>
@@ -94,11 +93,11 @@ export function ArcaTalksContent({ locale = 'es' }: { locale?: Locale }) {
           <p className="eyebrow">{t.eyebrow}</p>
           <h1 id="arca-talks-title" className="arca-talks-wordmark">ARCA<span>TALKS<span className="arca-talks-dot">.</span></span></h1>
           <p className="arca-talks-tagline">{t.tagline}</p><p className="arca-talks-welcome">{t.welcome}</p>
-          <div className="arca-talks-actions"><a className="action action-ink" href="#programa">{t.explore}</a><a className="arca-talks-resource-link" href="#charlas">{t.collection}</a></div>
+          <div className="arca-talks-actions"><a className="action action-ink" href={arcaTalksUrl}>{t.explore}</a><a className="arca-talks-resource-link" href="#charlas">{t.collection}</a></div>
         </div>
         <div className="arca-talks-poster">
           <div className="arca-talks-poster-image"><img src={`${basePath}/images/arca-talks-centro.webp`} alt={t.photoAlt} width={620} height={466} fetchPriority="high" /><span className="arca-talks-poster-caption">{t.poster}</span><span className="arca-talks-poster-dot" aria-hidden="true" /></div>
-          <div className="arca-talks-poster-bottom"><p className="arca-talks-days"><time dateTime="2027-01-21">21</time>–<time dateTime="2027-01-22">22</time></p><div className="arca-talks-poster-meta"><span>{t.january}<br />2027</span><span>IES Arca Real<br />Valladolid</span></div></div>
+          <div className="arca-talks-poster-bottom"><p className="arca-talks-days"><time dateTime="2027-01-26">26</time>–<time dateTime="2027-01-27">27</time></p><div className="arca-talks-poster-meta"><span>{t.january}<br />2027</span><span>Centro Cívico Delicias<br />Valladolid</span></div></div>
         </div>
       </section>
       <nav className="arca-talks-section-nav" aria-label={t.navigation}><div className="shell"><a href="#encuentro">{t.encounter}</a><a href="#programa">{t.programme}</a><a href="#charlas">{t.collection}</a><a href="#difusion">{t.diffusion}</a><span>{t.date}</span></div></nav>
@@ -108,7 +107,7 @@ export function ArcaTalksContent({ locale = 'es' }: { locale?: Locale }) {
       </section>
       <section id="programa" className="arca-talks-programme" aria-labelledby="arca-talks-programme-title"><div className="shell">
         <div className="arca-talks-section-heading"><div><p className="eyebrow">{t.daysLabel}</p><h2 id="arca-talks-programme-title">{t.programmeTitle}</h2></div><span className="arca-talks-status">{t.preparing}</span></div>
-        <div className="arca-talks-day-grid">{['21', '22'].map((day, i) => <article className="arca-talks-day" key={day}><time dateTime={`2027-01-${day}`}>{day}</time><div><h3>{t.days[i]}</h3><p>{t.pending}</p></div></article>)}</div>
+        <div className="arca-talks-day-grid">{['26', '27'].map((day, i) => <article className="arca-talks-day" key={day}><time dateTime={`2027-01-${day}`}>{day}</time><div><h3>{t.days[i]}</h3><p>{t.pending}</p></div></article>)}</div>
         <p className="arca-talks-programme-note">{t.programmeNote}</p>
       </div></section>
       <section id="charlas" className="arca-talks-collection shell" aria-labelledby="arca-talks-collection-title">
@@ -118,7 +117,7 @@ export function ArcaTalksContent({ locale = 'es' }: { locale?: Locale }) {
       </section>
       <section id="difusion" className="arca-talks-diffusion" aria-labelledby="arca-talks-diffusion-title"><div className="shell">
         <div><p className="eyebrow">{t.diffusion}</p><h2 id="arca-talks-diffusion-title">{t.diffusionTitle}</h2><p>{t.diffusionBody}</p></div>
-        <div className="arca-talks-social-poster" aria-hidden="true"><span>IES Arca Real · 2027</span><strong>ARCA<br />TALKS.</strong><span>{t.tagline}</span><span className="arca-talks-social-date">21–22 {t.january}</span></div>
+        <div className="arca-talks-social-poster" aria-hidden="true"><span>IES Arca Real · 2027</span><strong>ARCA<br />TALKS.</strong><span>{t.tagline}</span><span className="arca-talks-social-date">26–27 {t.january}</span></div>
       </div></section>
       <section className="arca-talks-credits shell" aria-label={locale === 'es' ? 'Organización y participantes' : 'Organisation and participants'}>
         <div><p className="eyebrow">{t.projectBy}</p><strong>IES Arca Real</strong><span>Valladolid</span></div>

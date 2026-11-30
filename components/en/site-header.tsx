@@ -1,4 +1,5 @@
 import { LanguageSwitcher } from '@/components/language-switcher';
+import { arcaTalksUrl } from '@/lib/site';
 /* oxlint-disable next/no-img-element -- Use the approved vector logo on static GitHub Pages. */
 import { basePath, contactUrl } from '@/lib/en/site';
 
@@ -44,7 +45,7 @@ export function SiteHeader({
           >
             About us
           </a>
-          <a href={`${basePath}/en/proyectos/arca-talks/`} className="nav-arca-talks" aria-current={active === 'arca-talks' ? 'page' : undefined}>ARCA TALKS</a>
+          <a href={arcaTalksUrl} className="nav-arca-talks">ARCA TALKS</a>
         </nav>
 
         <a href={contactUrl} className="header-cta">
@@ -71,7 +72,7 @@ export function SiteHeader({
             >
               About us
             </a>
-            <a href={`${basePath}/en/proyectos/arca-talks/`} className="nav-arca-talks" aria-current={active === 'arca-talks' ? 'page' : undefined}>ARCA TALKS</a>
+            <a href={arcaTalksUrl} className="nav-arca-talks">ARCA TALKS</a>
             <a href={contactUrl}>Contact</a>
           </nav>
         </details>

@@ -5,10 +5,10 @@ import { SiteFooter } from '@/components/en/site-footer';
 
 export const metadata: Metadata = {
   title: 'ARCA TALKS 2027 · Skills that open doors',
-  description: 'ARCA TALKS at IES Arca Real, Valladolid, on 21 and 22 January 2027. Programme, promotion and a collection of talks and resources.',
+  description: 'ARCA TALKS by IES Arca Real at Centro Cívico Delicias, Valladolid, on 26 and 27 January 2027. Programme, promotion and a collection of talks and resources.',
   openGraph: {
     title: 'ARCA TALKS 2027 · Skills that open doors',
-    description: '21 and 22 January 2027 · IES Arca Real · Valladolid. Ideas, communication and professional skills.',
+    description: '26 and 27 January 2027 · Centro Cívico Delicias · Valladolid. Ideas, communication and professional skills.',
     locale: 'en_GB',
   },
 };
